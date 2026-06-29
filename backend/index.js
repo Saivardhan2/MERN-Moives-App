@@ -24,6 +24,10 @@ app.use(cookieParser());
 
 const PORT = process.env.PORT || 3000;
 
+
+app.get("/", (req, res) => {
+  res.send("Movie API is running 🚀");
+});
 // Routes
 app.use("/api/v1/users", userRoutes);
 app.use("/api/v1/genre", genreRoutes);
